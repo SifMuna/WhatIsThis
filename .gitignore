@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local machine config (contains SDK path)
+local.properties
+
+# Kotlin metadata
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+
+# Android
+*.apk
+*.aab
+*.ap_
